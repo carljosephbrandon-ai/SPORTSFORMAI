@@ -1,0 +1,67 @@
+{
+  "model": "google/owlv2-base-patch16-ensemble",
+  "images_tested": 6,
+  "detected_count": 6,
+  "detections": [
+    {
+      "image": "pic1.jpg",
+      "detected": true,
+      "detection": {
+        "x": 130.0,
+        "y": 35.25,
+        "radius": 14.0,
+        "confidence": 0.7017130851745605
+      }
+    },
+    {
+      "image": "pic2.jpg",
+      "detected": true,
+      "detection": {
+        "x": 114.25,
+        "y": 53.375,
+        "radius": 12.25,
+        "confidence": 0.7520125508308411
+      }
+    },
+    {
+      "image": "pic3.jpg",
+      "detected": true,
+      "detection": {
+        "x": 44.375,
+        "y": 195.0,
+        "radius": 23.125,
+        "confidence": 0.7592254281044006
+      }
+    },
+    {
+      "image": "pic4.jpg",
+      "detected": true,
+      "detection": {
+        "x": 134.25,
+        "y": 91.0,
+        "radius": 37.0,
+        "confidence": 0.703345775604248
+      }
+    },
+    {
+      "image": "pic5.jpg",
+      "detected": true,
+      "detection": {
+        "x": 247.0,
+        "y": 46.3125,
+        "radius": 22.1875,
+        "confidence": 0.9059898257255554
+      }
+    },
+    {
+      "image": "pic6.jpg",
+      "detected": true,
+      "detection": {
+        "x": 302.0,
+        "y": 82.375,
+        "radius": 32.625,
+        "confidence": 0.8175744414329529
+      }
+    }
+  ]
+}

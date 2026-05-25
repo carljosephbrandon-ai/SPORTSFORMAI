@@ -1,0 +1,448 @@
+{
+  "video": "C:\\SPORTSFORMAI\\backend\\recordings\\carl\\2026_02_14_06_49_38.mp4",
+  "model": "IDEA-Research/grounding-dino-base",
+  "query": "a volleyball. a sports ball. a ball.",
+  "sample_interval_sec": 0.5,
+  "fps": 30.0,
+  "frame_count": 544,
+  "duration_sec": 18.133,
+  "samples_tested": 37,
+  "detections": 35,
+  "detection_rate": 0.945946,
+  "samples": [
+    {
+      "timestamp_sec": 0.0,
+      "detected": true,
+      "confidence": 0.31099,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        1.557,
+        1540.873,
+        1075.738,
+        1914.214
+      ]
+    },
+    {
+      "timestamp_sec": 0.5,
+      "detected": true,
+      "confidence": 0.282244,
+      "label": "a volleyball a a ball",
+      "box_xyxy": [
+        4.609,
+        1294.159,
+        1073.431,
+        1913.518
+      ]
+    },
+    {
+      "timestamp_sec": 1.0,
+      "detected": true,
+      "confidence": 0.221957,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        509.892,
+        1447.562,
+        586.793,
+        1640.531
+      ]
+    },
+    {
+      "timestamp_sec": 1.5,
+      "detected": true,
+      "confidence": 0.209519,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        234.177,
+        480.429,
+        339.605,
+        944.921
+      ]
+    },
+    {
+      "timestamp_sec": 2.0,
+      "detected": true,
+      "confidence": 0.246873,
+      "label": "a volleyball a a ball",
+      "box_xyxy": [
+        202.741,
+        423.574,
+        318.897,
+        901.445
+      ]
+    },
+    {
+      "timestamp_sec": 2.5,
+      "detected": false,
+      "confidence": null,
+      "label": null,
+      "box_xyxy": null
+    },
+    {
+      "timestamp_sec": 3.0,
+      "detected": true,
+      "confidence": 0.173516,
+      "label": "a volleyball a ball a ball",
+      "box_xyxy": [
+        370.28,
+        1365.771,
+        531.879,
+        1613.464
+      ]
+    },
+    {
+      "timestamp_sec": 3.5,
+      "detected": true,
+      "confidence": 0.262786,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        271.379,
+        1348.817,
+        413.191,
+        1602.251
+      ]
+    },
+    {
+      "timestamp_sec": 4.0,
+      "detected": true,
+      "confidence": 0.292488,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        873.697,
+        5.987,
+        1075.472,
+        515.906
+      ]
+    },
+    {
+      "timestamp_sec": 4.5,
+      "detected": false,
+      "confidence": null,
+      "label": null,
+      "box_xyxy": null
+    },
+    {
+      "timestamp_sec": 5.0,
+      "detected": true,
+      "confidence": 0.340229,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        237.001,
+        1.96,
+        443.43,
+        96.051
+      ]
+    },
+    {
+      "timestamp_sec": 5.5,
+      "detected": true,
+      "confidence": 0.323516,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        252.155,
+        352.763,
+        368.384,
+        530.501
+      ]
+    },
+    {
+      "timestamp_sec": 6.0,
+      "detected": true,
+      "confidence": 0.329786,
+      "label": "a volleyball a ball",
+      "box_xyxy": [
+        470.513,
+        517.48,
+        596.54,
+        648.589
+      ]
+    },
+    {
+      "timestamp_sec": 6.5,
+      "detected": true,
+      "confidence": 0.213866,
+      "label": "a volleyball a a ball",
+      "box_xyxy": [
+        780.122,
+        238.808,
+        819.184,
+        284.137
+      ]
+    },
+    {
+      "timestamp_sec": 7.0,
+      "detected": true,
+      "confidence": 0.32395,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        437.46,
+        687.927,
+        535.558,
+        786.661
+      ]
+    },
+    {
+      "timestamp_sec": 7.5,
+      "detected": true,
+      "confidence": 0.349286,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        439.494,
+        726.653,
+        514.184,
+        813.649
+      ]
+    },
+    {
+      "timestamp_sec": 8.0,
+      "detected": true,
+      "confidence": 0.366189,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        408.192,
+        756.209,
+        490.957,
+        834.151
+      ]
+    },
+    {
+      "timestamp_sec": 8.5,
+      "detected": true,
+      "confidence": 0.367979,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        358.848,
+        769.329,
+        441.418,
+        854.123
+      ]
+    },
+    {
+      "timestamp_sec": 9.0,
+      "detected": true,
+      "confidence": 0.362194,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        408.731,
+        726.74,
+        491.852,
+        808.272
+      ]
+    },
+    {
+      "timestamp_sec": 9.5,
+      "detected": true,
+      "confidence": 0.357367,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        509.655,
+        681.465,
+        590.321,
+        765.902
+      ]
+    },
+    {
+      "timestamp_sec": 10.0,
+      "detected": true,
+      "confidence": 0.352206,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        549.745,
+        705.762,
+        628.852,
+        785.41
+      ]
+    },
+    {
+      "timestamp_sec": 10.5,
+      "detected": true,
+      "confidence": 0.355277,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        571.581,
+        597.77,
+        650.75,
+        682.242
+      ]
+    },
+    {
+      "timestamp_sec": 11.0,
+      "detected": true,
+      "confidence": 0.352374,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        573.23,
+        619.912,
+        652.547,
+        703.454
+      ]
+    },
+    {
+      "timestamp_sec": 11.5,
+      "detected": true,
+      "confidence": 0.37738,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        513.87,
+        784.452,
+        594.662,
+        868.676
+      ]
+    },
+    {
+      "timestamp_sec": 12.0,
+      "detected": true,
+      "confidence": 0.308509,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        537.749,
+        358.483,
+        618.5,
+        432.54
+      ]
+    },
+    {
+      "timestamp_sec": 12.5,
+      "detected": true,
+      "confidence": 0.33177,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        426.085,
+        228.171,
+        506.949,
+        312.593
+      ]
+    },
+    {
+      "timestamp_sec": 13.0,
+      "detected": true,
+      "confidence": 0.203362,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        521.938,
+        221.476,
+        582.619,
+        289.101
+      ]
+    },
+    {
+      "timestamp_sec": 13.5,
+      "detected": true,
+      "confidence": 0.197323,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        767.122,
+        224.238,
+        827.364,
+        291.57
+      ]
+    },
+    {
+      "timestamp_sec": 14.0,
+      "detected": true,
+      "confidence": 0.19649,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        767.102,
+        224.599,
+        827.289,
+        291.239
+      ]
+    },
+    {
+      "timestamp_sec": 14.5,
+      "detected": true,
+      "confidence": 0.197119,
+      "label": "a volleyball a a ball",
+      "box_xyxy": [
+        766.862,
+        224.552,
+        827.515,
+        290.88
+      ]
+    },
+    {
+      "timestamp_sec": 15.0,
+      "detected": true,
+      "confidence": 0.227155,
+      "label": "a volleyball a a ball",
+      "box_xyxy": [
+        775.139,
+        233.274,
+        817.429,
+        280.245
+      ]
+    },
+    {
+      "timestamp_sec": 15.5,
+      "detected": true,
+      "confidence": 0.236685,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        530.422,
+        229.733,
+        569.77,
+        277.364
+      ]
+    },
+    {
+      "timestamp_sec": 16.0,
+      "detected": true,
+      "confidence": 0.230695,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        436.057,
+        315.613,
+        474.98,
+        361.42
+      ]
+    },
+    {
+      "timestamp_sec": 16.5,
+      "detected": true,
+      "confidence": 0.236045,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        801.241,
+        1197.492,
+        1021.079,
+        1413.301
+      ]
+    },
+    {
+      "timestamp_sec": 17.0,
+      "detected": true,
+      "confidence": 0.433077,
+      "label": "a volleyball a a ball",
+      "box_xyxy": [
+        3.955,
+        4.988,
+        1076.493,
+        1912.372
+      ]
+    },
+    {
+      "timestamp_sec": 17.5,
+      "detected": true,
+      "confidence": 0.303686,
+      "label": "a volleyball a a ball",
+      "box_xyxy": [
+        4.876,
+        3.789,
+        1075.151,
+        1908.011
+      ]
+    },
+    {
+      "timestamp_sec": 18.0,
+      "detected": true,
+      "confidence": 0.273883,
+      "label": "a volleyball a sports ball a ball",
+      "box_xyxy": [
+        563.793,
+        0.408,
+        714.172,
+        81.298
+      ]
+    }
+  ]
+}

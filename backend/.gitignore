@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+recordings/
+.env
+ball_detector_settings.json
